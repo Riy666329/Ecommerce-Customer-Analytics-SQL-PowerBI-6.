@@ -73,7 +73,6 @@ Data modelling, one-to-many relationships, DAX measures, date table, KPI cards, 
 **E-Commerce Customer Analytics & Retention Dashboard | MySQL, Power BI**
 - Designed a relational analytics dataset covering customers, products, orders, and order items.
 - Wrote SQL queries using joins, CTEs, aggregations, and CASE statements to analyze revenue, repeat purchases, customer lifetime value, and order outcomes.
-- Developed a multi-page Power BI dashboard with DAX KPIs, monthly revenue trends, category performance, and customer insights to support data-driven business decisions.
-
+- Designed a three-page Power BI dashboard with DAX KPI definitions, monthly revenue trends, category performance, and customer insights to demonstrate data-driven business analysis.
 ## Data note
 The dataset is generated for portfolio demonstration. Do not represent it as confidential, production, or company data.
